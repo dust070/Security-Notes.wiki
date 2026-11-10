@@ -1,12 +1,17 @@
-Install the tools on the VM, these tools are often what you can use to investigate:
-* Process Monitor
-* Autoruns
->  Filter by **Services**, **Scheduled Tasks**,** Drivers**, **Winlogon**
-* TCP
-* Process monitor
-* System Monitor (sysmon)
+Checking for breaches:
+- Look for extra administrator rolls
+- Check for remote software (if possible check if port 3389 is being used)
+-
+What was stolen:
+- Check for logs (Opening the log file location lets you view when something was done/ stolen)
+= Output tab > change to History Output > Select the query and a log location should present itself 
 
-Baked in - Windows Defender Firewall
+- Note the time and date
 
-List of things to look for:
+- Note what data is being stolen
+
+- Plichten : Meld, Registratie, zorg
+
+- Management report: Keep it short and sweet, include all your findings.
+
 ****_https://magnetclicks.com/windows-server-2022-hardening-checklist/#%F0%9F%9B%A1%EF%B8%8F_Step_2_Enable_Windows_Defender_Security_Baselines_****
